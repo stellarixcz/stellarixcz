@@ -6,7 +6,7 @@
 
 ### 🌐 Contacts & Support
 
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/YOUR_DISCORD_ID)
+[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/1526001384028372996)
 
 **Crypto Wallets / Donate:**  
 [![Bitcoin](https://img.shields.io/badge/BTC-FF9900?style=for-the-badge&logo=bitcoin&logoColor=white)](#) `your_btc_address_here`  
@@ -28,6 +28,7 @@
 
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=clion,pycharm,idea,vscode,git />
+    <img src="https://skillicons.dev/icons?i=clion,pycharm,idea,vscode,git,vim" />
   </a>
 </p>
+```
