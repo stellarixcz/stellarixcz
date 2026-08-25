@@ -1,4 +1,3 @@
----
 # hey, i'm stellarix 👋
 
 14-year-old begginer dev into C++ and low-level stuff. currently learning and trying to be good at cpp
@@ -27,6 +26,3 @@
     <img src="https://skillicons.dev/icons?i=clion,pycharm,idea,vscode,git,vim" />
   </a>
 </p>
-
-
-```
